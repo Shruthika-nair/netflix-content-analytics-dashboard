@@ -19,7 +19,8 @@ Key visuals:
 
 ### Page 2 — Ratings & Insights
 
-<img width="1266" height="678" alt="image" src="https://github.com/user-attachments/assets/31a9be41-3f76-4fc4-92df-4a9a036bee4f" />
+<img width="1247" height="654" alt="image" src="https://github.com/user-attachments/assets/26d777d6-cb88-4b1b-aafc-935fa097111d" />
+
 
 
 Key visuals:
@@ -64,11 +65,13 @@ Ratings Categories | XX
 3. Interact with slicers and visuals  
 
 ## Project Structure
+
+```
 ├── README.md
-├── Netflix Content Analytics Dashboard.pbix
-├── screenshots/
-│ ├── page1-overview.png
-│ └── page2-ratings.png
+├── Netflix Content Analytics Dashboard.pbix    # Power BI report file
+├── Screenshot 2026-03-04 001016.png           # Dashboard Page 1
+├── Screenshot 2026-03-04 001032.png           # Dashboard Page 2
+```
 
 
 ## License
