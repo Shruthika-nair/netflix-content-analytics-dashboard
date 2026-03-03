@@ -5,7 +5,9 @@ An interactive Power BI dashboard analyzing Netflix content data across genres, 
 ## Dashboard Preview
 
 ### Page 1 — Content Overview
-<img width="1408" height="790" alt="image" src="https://github.com/user-attachments/assets/6be7a5a9-f7d0-4cd8-9e78-ed0db411f442" />
+
+<img width="1162" height="650" alt="image" src="https://github.com/user-attachments/assets/7e7e58a0-4029-49e9-acf8-08e27bdd4492" />
+
 
 
 Key visuals:
@@ -19,7 +21,8 @@ Key visuals:
 
 ### Page 2 — Ratings & Insights
 
-<img width="1247" height="654" alt="image" src="https://github.com/user-attachments/assets/26d777d6-cb88-4b1b-aafc-935fa097111d" />
+<img width="1679" height="780" alt="image" src="https://github.com/user-attachments/assets/eba68dd2-fba3-48e4-943d-528bdd69d228" />
+
 
 
 
@@ -35,13 +38,13 @@ Key visuals:
 
 Metric | Value
 -------|-------
-Total Titles | XX
-Movies | XX
-TV Shows | XX
-Countries Covered | XX
-Release Year Range | XXXX – XXXX
-Unique Genres | XX
-Ratings Categories | XX
+Total Titles | 9000
+Movies | 6000
+TV Shows | 3000
+Countries Covered | 94 (Top 10 Visualized)
+Release Year Range | 1925 – 2021
+Unique Genres | Top 10 (by frequency)
+Ratings Categories | 14
 
 ## Features
 
@@ -58,11 +61,13 @@ Ratings Categories | XX
 - Power Query — Data transformation
 - Data Modeling — Table relationships
 
+
 ## How to Open
 
-1. Download the .pbix file  
-2. Open with Power BI Desktop  
-3. Interact with slicers and visuals  
+1. Download the `.pbix` file  
+   (`Netflix Content Analytics Dashboard.pbix`)
+2. Open with [Power BI Desktop](https://powerbi.microsoft.com/desktop/) (free)
+3. Interact with slicers and visuals to explore the data
 
 ## Project Structure
 
